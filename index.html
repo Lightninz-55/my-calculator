@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="abc.css">
+</head>
+<body>
+    <div class="container">
+            <p>casio</p>
+            <input type="text" readonly id="inputs" placeholder="0">
+            <table>
+                <tr>
+                    <td><button onclick="clearA()" class="AC">AC</button></td>
+                    <td><button onclick="appendValue('%')" class="percentage">%</button></td>
+                    <td><button onclick="appendValue(DEL)" class="delete">DEL</button></td>
+                    <td><button onclick="appendValue('/')" class="divide">/</button></td>
+                </tr>
+                 <tr>
+                    <td><button onclick="appendValue('7')" class="7">7</button></td>
+                    <td><button onclick="appendValue('8')" class="8">8</button></td>
+                    <td><button onclick="appendValue('9')" class="9">9</button></td>
+                    <td><button onclick="appendValue('*')" class="multiply">*</button></td>
+                </tr>
+                 <tr>
+                    <td><button onclick="appendValue('4')" class="4">4</button></td>
+                    <td><button onclick="appendValue('5')" class="5">5</button></td>
+                    <td><button onclick="appendValue('6')" class="6">6</button></td>
+                    <td><button onclick="appendValue('-')" class="subtract">-</button></td>
+                </tr>
+                 <tr>
+                    <td><button onclick="appendValue('1')" class="1">1</button></td>
+                    <td><button onclick="appendValue('2')" class="2">2</button></td>
+                    <td><button onclick="appendValue('3')" class="3">3</button></td>
+                    <td><button onclick="appendValue('+')" class="add">+</button></td>
+                </tr>
+                 <tr>
+                    <td><button onclick="appendValue('00')" class="00">00</button></td>
+                    <td><button onclick="appendValue( '0' )" class="0">0</button></td>
+                    <td><button onclick="appendValue('.')" class=".">.</button></td>
+                    <td><button onclick="calculatE()" class="calculate">=</button></td>
+                </tr>
+            </table>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

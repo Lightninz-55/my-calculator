@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+    color: white;
+}
+nav{
+    display: flex;
+    background-color: rgb(124, 115, 115);
+    color: white;
+    margin-left: 100px;
+    margin-right: 100px;
+    height :40px;
+    align-items: center;
+}
+nav ul{
+    text-decoration: none;
+}
+nav ul>li{
+    display: inline;
+    padding: 40px ;
+}
+.container{
+    display: flex;
+    padding-bottom: 97px;
+}
+.left-about{
+    margin-top: 200px;
+    margin-left: 100px;
+    width: 60%;
+}
+.left-about p{
+    padding-bottom: 20px;
+}
+p{
+    padding:10px;
+}
+.left-about h1{
+    padding: 0px 30px 30px 30px;
+}
+.sidebar{
+    position: relative;
+    margin-left: 10px;
+    margin-top: 120px;
+    margin-right: 300px;
+}
+.myskills{
+    background-color:rgb(124, 115, 115);
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    border-radius: 5px;
+}
+footer {
+            background-color: rgb(124, 115, 115);
+            color: #fff;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
